@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Portfolio</title>
+</head>
+<body>
+
+<h1>Your Portfolio</h1>
+
+<table border="1">
+    <tr>
+        <th>ID</th>
+        <th>Stock Name</th>
+        <th>Quantity</th>
+        <th>Price</th>
+    </tr>
+
+    <tr th:each="stock : ${stocks}">
+        <td th:text="${stock.id}"></td>
+        <td th:text="${stock.stockName}"></td>
+        <td th:text="${stock.quantity}"></td>
+        <td th:text="${stock.price}"></td>
+    </tr>
+
+</table>
+
+<br>
+<a href="/">Back</a>
+
+</body>
+</html>

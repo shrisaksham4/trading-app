@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Trading Portfolio</title>
+</head>
+<body>
+
+<h1>Trading Portfolio</h1>
+
+<h2>Buy Stock</h2>
+<form action="/buy" method="post">
+    Stock Name: <input type="text" name="stockName"><br><br>
+    Quantity: <input type="number" name="quantity"><br><br>
+    Price: <input type="number" name="price"><br><br>
+    <button type="submit">Buy</button>
+</form>
+
+<h2>Sell Stock</h2>
+<form action="/sell" method="post">
+    Stock Name: <input type="text" name="stockName"><br><br>
+    Quantity: <input type="number" name="quantity"><br><br>
+    <button type="submit">Sell</button>
+</form>
+
+<h2>View Portfolio</h2>
+<form action="/portfolio" method="get">
+    <button type="submit">View</button>
+</form>
+
+</body>
+</html>
